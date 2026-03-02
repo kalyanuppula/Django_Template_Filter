@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+{%for employee in employees%}
+<h1>{{emplyee.name}}  Information</h1>
+<ul>
+  <li>Name:{{employee.name}}</li>
+  <li>salary:{{employee.salary}}</li>
+  <li>date:{{employee.date}}</li>
+</ul>
+{% load cust_filter %}
+<li>Name:{{employee.name | fnu:3}}</li>
+
+{%endfor%}
+
+</body>
+</html>

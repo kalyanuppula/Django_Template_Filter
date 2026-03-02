@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<li>Name:{{record.name | upper}}</li>
+<li>Date:{{record.date | date:"d-m-Y"}}</li>
+    {% for record in filter_model %}
+    <h1>{{record.name}} Information</h1>
+    <ul>
+        <li>Name:{{record.name}}</li>
+        <li>Emp_id:{{record.emp_id}}</li>
+        <li>Salary:{{record.salary}}</li>
+        <li>Date:{{record.date}}</li>
+    </ul><hr>
+<li>Name:{{record.name | upper}}</li>
+<li>Date:{{record.date | date:"d-m-Y"}}</li>
+    {% endfor %}
+</body>
+</html>
